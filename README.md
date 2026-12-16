@@ -11,9 +11,26 @@ HAM10000: https://doi.org/10.7910/DVN/DBW86T
 
 ## Team
 (
+    Name: Saman Imran,
+    Roll number: F2024cs018,
+    GitHub username: samanimran944-beep
+)
+
+(
     Name: Hafiza Aiman Mudassar,
     Roll number: F2024cs030,
     GitHub username: CodeByAiman
+)
+
+(
+    Name: Hafsa Mudassar,
+    Roll number: TF2024cs052,
+    GitHub username: mahamudassar08-cmyk
+)
+
+(   Name: Maryam Nauman,
+    Roll number: TF2024cs053,
+    GitHub username: MaryamNauman3112 
 )
 
 ## How to run
