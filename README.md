@@ -1,10 +1,25 @@
 # DermaBalance
 
-## Dataset
-Dataset Link: HAM10000 [1]: doi.org/10.7910/DVN/DBW86T
+Improving rare-class skin lesion classification with uncertainty flagging.
 
-## Team Members
-- Member 1: Saman Imran
-- Member 2: Hafiza Aiman Mudassar
-- Member 3: Hafsa Mudassar
-- Member 4: Maryam Nauman
+## Problem
+HAM10000 is highly imbalanced, so models do worse on rare skin lesion classes. We improve rare-class results and flag uncertain predictions. This is a student project, not a diagnostic tool.
+
+## Dataset
+HAM10000: https://doi.org/10.7910/DVN/DBW86T
+(non-commercial licence; do not upload the dataset to this repo)
+
+## Team
+(
+    Name: Hafiza Aiman Mudassar,
+    Roll number: F2024cs030,
+    GitHub username: CodeByAiman
+)
+
+## How to run
+1. `pip install -r requirements.txt`
+2. Download the dataset from the link above into `data/`.
+3. Training code will be added in Week 2.
+
+## Folders
+data/ notebooks/ src/ models/ reports/ app/
