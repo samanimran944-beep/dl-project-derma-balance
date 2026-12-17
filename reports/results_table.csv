@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1-score (macro),Balanced acc.,Training time
+Baseline 1: Random Forest,0.7149,0.4231,0.3244,0.3284,0.3244,1.4 min
+Baseline 2: Simple CNN,0.6048,0.4057,0.5553,0.4387,0.5553,2.0 min

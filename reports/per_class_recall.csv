@@ -1,0 +1,8 @@
+,Baseline 1: Random Forest,Baseline 2: Simple CNN
+nv,0.928,0.626
+mel,0.138,0.753
+bkl,0.444,0.377
+bcc,0.506,0.558
+akiec,0.204,0.519
+vasc,0.0,0.955
+df,0.05,0.1
