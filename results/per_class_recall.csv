@@ -1,0 +1,8 @@
+,Baseline 1: Random Forest,Baseline 2: Simple CNN,Baseline 3: EfficientNet-B0
+nv,0.928,0.598,0.855
+mel,0.138,0.534,0.776
+bkl,0.444,0.623,0.673
+bcc,0.506,0.494,0.714
+akiec,0.204,0.389,0.593
+vasc,0.0,0.636,0.636
+df,0.05,0.25,0.55
