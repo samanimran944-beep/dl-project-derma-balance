@@ -6,7 +6,7 @@ This is a student project, not a diagnostic tool.
 - Saman Imran (F2024CS018), GitHub: samanimran944-beep
 - Hafiza Aiman Mudassar (F2024CS030), GitHub: CodeByAiman
 - Hafsa Mudassar (TF2024CS052), GitHub: mahamudassar08-cmyk
-- Maryam Nauman (TF2024CS053), GitHub: MaryamNauman3112
+- Maryam Nauman (TF2024CS054), GitHub: MaryamNauman3112
 
 ## Dataset
 HAM10000: 10,015 images, 7 classes, CC BY-NC 4.0: https://doi.org/10.7910/DVN/DBW86T
