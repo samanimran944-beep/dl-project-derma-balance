@@ -4,7 +4,7 @@ Improving rare-class skin lesion classification with transfer learning.
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![Streamlit](https://img.shields.io/badge/App-Streamlit-red)
 
-**Live demo:** ADD_RENDER_LINK_HERE
+**Live demo:** (https://dl-project-derma-balance-production.up.railway.app)
 
 > This is a student project, not a diagnostic tool.
 
