@@ -1,0 +1,6 @@
+image_id,dx,predicted,why
+ISIC_0024710,akiec,bcc,"Likely similar appearance; akiec has 228 training images, bcc has 361."
+ISIC_0030785,akiec,bcc,"Likely similar appearance; akiec has 228 training images, bcc has 361."
+ISIC_0032125,nv,bcc,"Likely similar appearance; nv has 4666 training images, bcc has 361."
+ISIC_0030549,akiec,bcc,"Likely similar appearance; akiec has 228 training images, bcc has 361."
+ISIC_0025881,nv,df,"Likely similar appearance; nv has 4666 training images, df has 76."
