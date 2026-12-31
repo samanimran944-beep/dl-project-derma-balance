@@ -68,7 +68,7 @@ To train: open `notebooks/02_proposed_model.ipynb` in Google Colab, select **Run
 Baselines: `notebooks/01_eda_baseline.ipynb`.
 
 ## Folders
-`app/` `data/` `notebooks/` `src/` `models/` `reports/`
+`web/` `data/` `notebooks/` `src/` `models/` `reports/`
 
 ## Team
 | Name | Roll number | GitHub | Contribution |
